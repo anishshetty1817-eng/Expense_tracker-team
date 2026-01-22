@@ -4,9 +4,9 @@
 A collaborative Python expense tracker built by our team demonstrating Git collaboration and version control. Track your daily expenses, analyze spending patterns, and save data persistently.
 
 ## 👥 Team Members & Contributions
-- **Raj Mehta** - Initial setup and basic expense tracking (add, view, total)
-- **Priya Singh** - Category analysis, summary reports, and delete functionality
-- **Arjun Desai** - Data persistence, search feature, and UI enhancements
+- **Anish B L** - Initial setup and basic expense tracking (add, view, total)
+- **Aditya M** - Category analysis, summary reports, and delete functionality
+- **Hemanth H G** - Data persistence, search feature, and UI enhancements
 
 ## ✨ Features
 - ➕ Add expenses with amount, category, description, and timestamp
